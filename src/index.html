@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><link rel="icon" href="data:,"><title>Armored Patrol</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>/*STYLE*/</style></head>
+<body>
+<canvas id="view"></canvas>
+<section id="garage">
+<header><div class="brand"><svg width="51" height="46" viewBox="0 0 52 46" fill="currentColor"><path d="M1 4h50l-5 9H6zM8 17h36l-5 9H13zm7 13h22L26 45z"/></svg>ARMORED <em>PATROL</em></div>
+<div id="maps" role="group" aria-label="Выбор карты"></div><nav><button data-act="sound" title="Звук"></button><button data-act="help" title="Управление"></button><button data-act="settings" title="Настройки"></button><button data-act="full" title="На весь экран"></button></nav>
+</header>
+<div id="spin"></div>
+<aside>
+<div id="class"></div>
+<h1></h1>
+<div id="specs"></div>
+<div class="caption">ВЫБЕРИТЕ КОМАНДУ</div>
+<div class="teams"><button data-side="0">Синие</button><button data-side="1">Красные</button></div>
+<button class="primary" data-act="play">В БОЙ <svg viewBox="0 0 32 22" width="32" height="22" fill="currentColor"><path d="M0 1h8l8 10-8 10H0l8-10zm13 0h8l8 10-8 10h-8l8-10z"/></svg></button>
+<button data-act="network"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20M4 6.5h16M4 17.5h16"/></svg>Сетевая игра</button>
+</aside>
+<button data-act="career" title="Послужной список"></button>
+<div id="rotateHint"></div>
+<footer><div class="caption"><span>ТЕХНИКА</span><b>21</b><i></i><span id="counter"></span></div>
+<div id="row"><button id="prev" title="Назад">‹</button><div id="cards"></div><button id="next" title="Далее">›</button></div>
+</footer></section>
+<section id="hud" hidden>
+<canvas id="overlay"></canvas>
+<button data-act="pause" title="Пауза  [Esc]">Ⅱ</button>
+<div id="latency"></div><div id="notice"></div>
+<div id="health"></div>
+<div id="weapons"></div>
+<div id="buildMenu" hidden></div>
+<canvas id="map" width="420" height="420"></canvas>
+<div id="scores" hidden></div></section>
+<section id="dialog" hidden><article></article></section>
+<div id="fps"></div><div id="error"></div>
+<script>window.onerror=(msg,url,line)=>{document.querySelector('#error').textContent=msg+' ('+line+')'}</script>
+<script>/*JS*/</script></body></html>

@@ -1,0 +1,9 @@
+node_modules/
+work/
+dist/*.exe
+dist/*.zip
+*.key
+*.pem
+*.crt
+.env
+.env.*
